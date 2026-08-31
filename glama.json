@@ -1,0 +1,6 @@
+{
+  "name": "komga-mcp",
+  "description": "Komga comics/manga/BD/eBook server bridge \u2014 libraries, series, books, read progress, OPDS",
+  "version": "0.1.0",
+  "author": "sandraschi"
+}

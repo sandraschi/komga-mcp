@@ -1,0 +1,3 @@
+# komga-mcp
+Komga comics/manga/BD/eBook server bridge — libraries, series, books, read progress, OPDS
+Backend 11187 Frontend 11188
