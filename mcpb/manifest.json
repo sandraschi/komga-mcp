@@ -1,0 +1,50 @@
+{
+  "manifest_version": "0.2",
+  "name": "komga-mcp",
+  "version": "0.1.2",
+  "description": "Komga comics/manga/BD/eBook server bridge \u2014 libraries, series, books, read progress, OPDS",
+  "author": {
+    "name": "Sandra Schipal"
+  },
+  "server": {
+    "type": "python",
+    "entry_point": "src/komga_mcp/server.py",
+    "mcp_config": {
+      "command": "python",
+      "args": [
+        "-m",
+        "komga_mcp.server",
+        "--stdio"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "komga_library",
+      "description": "Manage Komga libraries (list, get) with pagination"
+    },
+    {
+      "name": "komga_series",
+      "description": "Browse and search Komga series"
+    },
+    {
+      "name": "komga_books",
+      "description": "List/get books and mark read progress"
+    },
+    {
+      "name": "komga_users",
+      "description": "List/get Komga users"
+    },
+    {
+      "name": "komga_system",
+      "description": "Komga system status and health"
+    },
+    {
+      "name": "show_komga_status_prefab",
+      "description": "Prefab status card for Komga"
+    }
+  ]
+}
