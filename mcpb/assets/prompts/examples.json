@@ -1,0 +1,947 @@
+[
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 1 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 2 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 3 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 4 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 5 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 6 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 7 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 8 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 9 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 10 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 11 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 12 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 13 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 14 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 15 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 16 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 17 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 18 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 19 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 20 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 21 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 22 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 23 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 24 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 25 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 26 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 27 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 28 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 29 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 30 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 31 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 32 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 33 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 34 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 35 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 36 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 37 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 38 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 39 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 40 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 41 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 42 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 43 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 44 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 45 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 46 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 47 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 48 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 49 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 50 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 51 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 52 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 53 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 54 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 55 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 56 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 57 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 58 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 59 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 60 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 61 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 62 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 63 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 64 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 65 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 66 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 67 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 68 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 69 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 70 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 71 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 72 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 73 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 74 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 75 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 76 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 77 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 78 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 79 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 80 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 81 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 82 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 83 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 84 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 85 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 86 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 87 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 88 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 89 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 90 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 91 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 92 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 93 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 94 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 95 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 96 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 97 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 98 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 99 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 100 for status"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "list",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 101 for list"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "get",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 102 for get"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "search",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 103 for search"
+  },
+  {
+    "tool": "komga_library",
+    "operation": "mark_progress",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 104 for mark_progress"
+  },
+  {
+    "tool": "komga_system",
+    "operation": "status",
+    "args": {
+      "limit": 20,
+      "offset": 0
+    },
+    "description": "Example 105 for status"
+  }
+]
