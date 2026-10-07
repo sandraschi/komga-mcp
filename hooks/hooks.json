@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "text",
+        "text": "## komga-mcp: probe GET 127.0.0.1:11187/api/health, then komga_library_tool(operation=\"list\"). Flow: libraries -> series -> books -> mark_progress. MOCK_MODE=1 until KOMGA_URL set. End of work: CHANGELOG.md + just ci."
+      }
+    ]
+  }
+}
