@@ -23,6 +23,7 @@ def _error(msg, typ="general"):
     logger.exception("Tool error %s [%s]", msg, typ)
     return {
         "success": False,
+        "message": msg,
         "error": msg,
         "error_type": typ,
         "suggestions": ["Check .env KOMGA_URL/KOMGA_USER", "MOCK_MODE=1 returns mock data"],
@@ -71,6 +72,9 @@ async def komga_series(
     """[RATIONALE] Portmanteau for series browsing/search.
     ## Return Format
     {"success": bool, "message": str, "result": {"items": list, "has_more": bool}}
+    ## Examples
+    komga_series(operation="list", limit=20)
+    komga_series(operation="search", query="Mock")
     """
     try:
         if operation == "list":
@@ -109,6 +113,9 @@ async def komga_books(
     """[RATIONALE] Books and read progress.
     ## Return Format
     {"success": bool, "message": str, "result": dict}
+    ## Examples
+    komga_books(operation="list", series_id="ser-1")
+    komga_books(operation="mark_progress", book_id="book-1", progress=0.5)
     """
     try:
         if operation == "list":
@@ -138,6 +145,12 @@ async def komga_books(
 async def komga_users(
     operation: Annotated[Literal["list", "get"], Field(description="Op")] = "list", user_id: str | None = None
 ):
+    """[RATIONALE] Portmanteau for user lookup.
+    ## Return Format
+    {"success": bool, "message": str, "result": {"items": list}}
+    ## Examples
+    komga_users(operation="list")
+    """
     try:
         mock = [{"id": "u1", "email": "joe.mocky@example.com"}, {"id": "u2", "email": "sandra.mockinger@example.com"}]
         if operation == "list":
@@ -151,6 +164,12 @@ async def komga_users(
 
 
 async def komga_system(operation: Annotated[Literal["status"], Field(description="Op")] = "status"):
+    """[RATIONALE] Health/status singleton.
+    ## Return Format
+    {"success": bool, "message": str, "result": {"status": str, "version": str}}
+    ## Examples
+    komga_system(operation="status")
+    """
     try:
         return {
             "success": True,

@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.2",
   "name": "komga-mcp",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Komga comics/manga/BD/eBook server bridge \u2014 libraries, series, books, read progress, OPDS",
   "author": {
     "name": "Sandra Schipal"
@@ -13,7 +13,8 @@
       "command": "python",
       "args": [
         "-m",
-        "komga_mcp.server"
+        "komga_mcp.server",
+        "--stdio"
       ],
       "env": {
         "PYTHONUNBUFFERED": "1"
