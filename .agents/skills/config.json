@@ -1,0 +1,9 @@
+{
+  "auto_load": ["komga"],
+  "skills": {
+    "komga": {
+      "path": "../../.opencode/skills/komga/SKILL.md",
+      "note": "Komga bridge session bootstrap (libraries-series-books flow)"
+    }
+  }
+}
