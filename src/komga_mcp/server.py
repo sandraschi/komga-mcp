@@ -79,12 +79,24 @@ async def health(request):
     )
 
 
+async def tools_list(request):
+    try:
+        tools = await mcp.list_tools()
+        return JSONResponse({"tools": sorted(t.name for t in tools)})
+    except Exception:
+        return JSONResponse({"tools": []})
+
+
 def create_app():
+    from starlette.routing import Mount
+
+    mcp_http = mcp.http_app(path="/")
     app = Starlette(
         routes=[
             Route("/api/health", health),
-            Route("/api/tools", lambda r: JSONResponse({"tools": [t.name for t in mcp._tools]})),
+            Route("/api/tools", tools_list),
             Route("/health", health),
+            Mount("/mcp", app=mcp_http),
         ]
     )
     app.add_middleware(
@@ -107,18 +119,10 @@ def run():
     port = 11187
     if "--port" in sys.argv:
         port = int(sys.argv[sys.argv.index("--port") + 1])
-    # run HTTP+MCP
-    from fastmcp.server.http import create_http_app
-
-    _http = create_http_app(mcp, path="/mcp")
-    # mount health
-    _health = create_app()
-    # combine via starlette
-    # simplest: run mcp http
-    mcp.settings.port = port
-    mcp.settings.host = "127.0.0.1"
     logger.info(f"Starting komga-mcp on {port}")
-    mcp.run(transport="http", port=port, host="127.0.0.1")
+    import uvicorn
+
+    uvicorn.run(create_app(), host="127.0.0.1", port=port)
 
 
 if __name__ == "__main__":
