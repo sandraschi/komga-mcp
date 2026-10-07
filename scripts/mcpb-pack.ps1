@@ -1,17 +1,6 @@
-
-$ErrorActionPreference="Stop"
-$Root=$PSScriptRoot | Split-Path -Parent
-$Src="$Root/src"
-$Dst="$Root/mcpb/src"
-if(Test-Path $Dst){ Remove-Item -Recurse -Force $Dst }
-Copy-Item -Recurse -Force $Src $Dst
-Get-ChildItem -Path $Dst -Recurse -Directory -Filter "__pycache__" | Remove-Item -Recurse -Force
-Get-ChildItem -Path $Dst -Recurse -Include "*.pyc","*.bak","*.bak.*" | Remove-Item -Force
-$sys=(Get-Content "$Root/assets/prompts/system.md" -Raw).Split(" ",[StringSplitOptions]::RemoveEmptyEntries).Count
-$user=(Get-Content "$Root/assets/prompts/user.md" -Raw).Split(" ",[StringSplitOptions]::RemoveEmptyEntries).Count
-$ex=(Get-Content "$Root/assets/prompts/examples.json" | ConvertFrom-Json).Count
-Write-Host "system $sys user $user examples $ex"
-if($sys -lt 3000){ throw "system.md <3000 words" }
-if($user -lt 4000){ throw "user.md <4000 words" }
-if($ex -lt 100){ throw "examples <100" }
-Write-Host "Pack ready - run mcpb pack ."
+#Requires -Version 5.1
+# Shim: the canonical pack pipeline lives in mcp-central-docs (never vendored, so fixes apply fleet-wide).
+$central = Join-Path (Split-Path -Parent $PSScriptRoot | Split-Path -Parent) 'mcp-central-docs\scripts\fleet-mcpb-pack.ps1'
+if (-not (Test-Path $central)) { throw "Canonical pack script missing: $central (clone mcp-central-docs next to this repo)" }
+& $central -RepoRoot (Split-Path -Parent $PSScriptRoot)
+exit $LASTEXITCODE

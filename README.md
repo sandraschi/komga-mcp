@@ -21,7 +21,26 @@ Hands-in: webapp + Claude tools. Hands-out: headless `uv run python -m komga_mcp
 Portmanteau + prefab card. See docs/TOOLS.md.
 
 ## Install
-See INSTALL.md then docs/ONBOARDING.md.
+Claude Desktop (Windows) one-liner:
+
+```powershell
+irm https://github.com/sandraschi/komga-mcp/releases/latest/download/install.ps1 | iex
+```
+
+Other clients (stdio via uvx):
+
+```json
+{
+  "mcpServers": {
+    "komga-mcp": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/sandraschi/komga-mcp", "komga-mcp", "--stdio"]
+    }
+  }
+}
+```
+
+Dev install: see INSTALL.md then docs/ONBOARDING.md.
 
 ## Preview
 ![Dashboard](docs/screenshots/dashboard.png)

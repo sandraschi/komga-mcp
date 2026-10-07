@@ -27,7 +27,7 @@ logger = logging.getLogger("komga_mcp")
 
 START_TIME = time.monotonic()
 VERSION = "0.1.2"
-BACKEND_DEFAULT_PORT = int(os.getenv("BACKEND_PORT", "11187"))
+BACKEND_DEFAULT_PORT = int(os.getenv("MCP_PORT", os.getenv("BACKEND_PORT", "11187")))
 
 FLEET_ORIGIN_REGEX = (
     r"https?://(?:[a-zA-Z0-9-]+\.ts\.net|.*?\.tail-[a-f0-9]+\.ts\.net"

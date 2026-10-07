@@ -28,9 +28,9 @@ dist/
 build/
 *.mcpb
 
-# MCPB
+# MCPB (staging copy mcpb/src/ is derived + regenerable, never commit;
+# manifest/README/pyproject/assets under mcpb/ ARE tracked per standard)
 mcpb/src/
-mcpb/
 
 # Data / DB
 data/
