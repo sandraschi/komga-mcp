@@ -5,7 +5,7 @@ $BackendPort=11187
 $FrontendPort=11188
 $Root=$PSScriptRoot
 $env:PYTHONUNBUFFERED="1"
-if($Headless -and ($Host.UI.RawUI.WindowTitle -notmatch "Hidden")){ Start-Process pwsh -ArgumentList "-NoProfile","-File",$PSCommandPath,"-Headless" -WindowStyle Hidden; exit }
+if($Headless -and ($Host.UI.RawUI.WindowTitle -notmatch "Hidden")){ Start-Process powershell.exe -ArgumentList "-NoProfile","-File",$PSCommandPath,"-Headless" -WindowStyle Hidden; exit }
 $Host.UI.RawUI.WindowTitle="komga-mcp - backend :$BackendPort / frontend :$FrontendPort"
 Write-Host "  komga-mcp" -ForegroundColor Cyan
 Write-Host "  BACKEND   http://127.0.0.1:$BackendPort   (REST /api, MCP /mcp)" -ForegroundColor Gray
