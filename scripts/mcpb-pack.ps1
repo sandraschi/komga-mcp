@@ -5,6 +5,8 @@ $Src="$Root/src"
 $Dst="$Root/mcpb/src"
 if(Test-Path $Dst){ Remove-Item -Recurse -Force $Dst }
 Copy-Item -Recurse -Force $Src $Dst
+Get-ChildItem -Path $Dst -Recurse -Directory -Filter "__pycache__" | Remove-Item -Recurse -Force
+Get-ChildItem -Path $Dst -Recurse -Include "*.pyc","*.bak","*.bak.*" | Remove-Item -Force
 $sys=(Get-Content "$Root/assets/prompts/system.md" -Raw).Split(" ",[StringSplitOptions]::RemoveEmptyEntries).Count
 $user=(Get-Content "$Root/assets/prompts/user.md" -Raw).Split(" ",[StringSplitOptions]::RemoveEmptyEntries).Count
 $ex=(Get-Content "$Root/assets/prompts/examples.json" | ConvertFrom-Json).Count
