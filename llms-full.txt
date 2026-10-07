@@ -1,4 +1,7 @@
 # komga-mcp Full
 Komga comics/manga/BD/eBook server bridge — libraries, series, books, read progress, OPDS
 Ports 11187/11188
-Tools: [{'name': 'komga_library', 'description': 'Manage Komga libraries (list, get) with pagination'}, {'name': 'komga_series', 'description': 'Browse and search Komga series'}, {'name': 'komga_books', 'description': 'List/get books and mark read progress'}, {'name': 'komga_users', 'description': 'List/get Komga users'}, {'name': 'komga_system', 'description': 'Komga system status and health'}, {'name': 'show_komga_status_prefab', 'description': 'Prefab status card for Komga'}]
+Tools: komga_library_tool (list,get), komga_series_tool (list,search,get), komga_books_tool (list,get,mark_progress), komga_users_tool (list,get), komga_system_tool (status), komga_shutdown, show_komga_status_prefab. Prompt: komga_guide. Resource: komga://status.
+Endpoints: GET /api/health /api/status /api/tools /api/skills /api/capabilities /api/llm/discover /api/llm/providers /api/llm/models /api/llm/onboarding /api/v1/diagnostics; POST /api/chat /api/llm/chat /api/shutdown; MCP /mcp.
+Config vars: BACKEND_PORT (11187), FRONTEND_PORT (11188), MOCK_MODE (1), KOMGA_URL (default http://localhost:25600), KOMGA_USER, KOMGA_PASSWORD, KOMGA_API_KEY, MCP_TRANSPORT (http|stdio), OPENAI_API_KEY, ANTHROPIC_API_KEY. See .env.example.
+Transports: stdio via `python -m komga_mcp.server --stdio` (Claude Desktop); HTTP via --port (webapp/start.ps1).

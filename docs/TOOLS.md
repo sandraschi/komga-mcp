@@ -9,7 +9,14 @@ Portmanteau pattern — all operations via `operation` discriminator, pagination
 | `komga_books` | `list`, `get`, `mark_progress` | `book_id?`, `series_id?`, `progress?` | books + progress |
 | `komga_users` | `list`, `get` | `user_id?` | users |
 | `komga_system` | `status` | — | `{status, version}` mock/live |
+| `komga_shutdown` | — | `reason?` | graceful daemon stop (destructive) |
 | `show_komga_status_prefab` | — | — | `ToolResult` with `PrefabApp` (MOCK badge) |
+| prompt `komga_guide` | `topic?` | — | usage text with real op names |
+| resource `komga://status` | — | — | JSON status snapshot |
+
+REST: `GET /api/health /api/status /api/tools /api/skills /api/capabilities
+/api/llm/discover /api/llm/providers /api/llm/models /api/llm/onboarding
+/api/v1/diagnostics`, `POST /api/chat /api/llm/chat /api/shutdown`, MCP `/mcp`.
 
 Examples:
 ```python

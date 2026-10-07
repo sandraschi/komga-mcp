@@ -1,6 +1,15 @@
 {
   "name": "komga-mcp",
-  "description": "Komga comics/manga/BD/eBook server bridge \u2014 libraries, series, books, read progress, OPDS",
-  "version": "0.1.0",
-  "author": "sandraschi"
+  "description": "Komga comics/manga/BD/eBook server bridge — libraries, series, books, read progress, OPDS",
+  "version": "0.1.2",
+  "author": "sandraschi",
+  "tools": [
+    "komga_library_tool",
+    "komga_series_tool",
+    "komga_books_tool",
+    "komga_users_tool",
+    "komga_system_tool",
+    "komga_shutdown",
+    "show_komga_status_prefab"
+  ]
 }
